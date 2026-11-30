@@ -7,14 +7,14 @@ weekly_growth: 0
 daily_growth: 0
 forks: 0
 open_issues: 0
-confidence_score: 20
+confidence_score: 20.0
 confidence_grade: D
 citation_count: 1
 categories:
 sources:
   - OpenGithubs 周榜
-first_seen: 2026-08-24T11:03:56.905479
-last_updated: 2026-08-24T11:03:56.905480
+first_seen: 2026-11-30T23:37:12.239010
+last_updated: 2026-11-30T23:37:12.239011
 html_url: https://github.com/guillaumemeyer/watermarks-remover
 aliases:
   - guillaumemeyer/watermarks-remover
@@ -49,5 +49,5 @@ aliases:
 
 ---
 
-*First seen: 2026-08-24T11:03:56*  
-*Updated: 2026-08-24T11:03:56*
+*First seen: 2026-11-30T23:37:12*  
+*Updated: 2026-11-30T23:37:12*
