@@ -69,8 +69,8 @@
     "stablyai/orca": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T16:49:15.603105",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 19
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 20
     },
     "NandhaKishorM/laya": {
       "first_seen_week": "2026-W40",
@@ -1863,14 +1863,14 @@
     "thesysdev/openui": {
       "first_seen_week": "2026-W49",
       "first_seen_at": "2026-12-05T17:18:04.081329",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 5
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 6
     },
     "bitcoin/bitcoin": {
       "first_seen_week": "2026-W49",
       "first_seen_at": "2026-12-06T17:16:12.390186",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 4
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 5
     },
     "wrong-nebula/forma": {
       "first_seen_week": "2026-W50",
@@ -1983,32 +1983,32 @@
     "andrewyng/openworker": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-08T20:35:10.875314",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 3
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 4
     },
     "magnitudedev/magnitude": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-08T20:35:10.875314",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 3
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 4
     },
     "jundot/omlx": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-08T20:35:10.875314",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 3
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 4
     },
     "ArnasDon/wacrm": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-09T23:31:06.296882",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 2
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 3
     },
     "figma/mcp-server-guide": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-09T23:31:06.296882",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 2
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 3
     },
     "laravel/rust": {
       "first_seen_week": "2026-W50",
@@ -2025,14 +2025,14 @@
     "BitterSecurity/Decepticon": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 1
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 2
     },
     "langbot-app/LangBot": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 1
+      "last_seen_at": "2026-12-12T01:39:20.636043",
+      "seen_count": 2
     }
   }
 }
