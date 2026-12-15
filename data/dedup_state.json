@@ -69,8 +69,8 @@
     "stablyai/orca": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T16:49:15.603105",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 23
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 24
     },
     "NandhaKishorM/laya": {
       "first_seen_week": "2026-W40",
@@ -153,8 +153,8 @@
     "trycua/cua": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T18:14:39.901436",
-      "last_seen_at": "2026-10-05T19:22:49.028575",
-      "seen_count": 2
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 3
     },
     "browser-use/video-use": {
       "first_seen_week": "2026-W40",
@@ -171,26 +171,26 @@
     "OpenGithubs/weekly": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T18:14:39.901436",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 11
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 12
     },
     "OpenGithubs/monthly": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T18:14:39.901436",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 11
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 12
     },
     "OpenGithubs/github-weekly-rank": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T18:14:39.901436",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 11
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 12
     },
     "ruanyf/weekly": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T18:14:39.901436",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 11
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 12
     },
     "posit-dev/great-tables": {
       "first_seen_week": "2026-W40",
@@ -357,8 +357,8 @@
     "cursor/plugins": {
       "first_seen_week": "2026-W41",
       "first_seen_at": "2026-10-05T17:13:38.708025",
-      "last_seen_at": "2026-12-11T01:40:16.120493",
-      "seen_count": 28
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 29
     },
     "caddyserver/caddy": {
       "first_seen_week": "2026-W41",
@@ -663,8 +663,8 @@
     "mksglu/context-mode": {
       "first_seen_week": "2026-W43",
       "first_seen_at": "2026-10-19T17:07:48.124288",
-      "last_seen_at": "2026-10-26T16:55:11.946307",
-      "seen_count": 2
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 3
     },
     "lyogavin/airllm": {
       "first_seen_week": "2026-W43",
@@ -933,8 +933,8 @@
     "tt-a1i/archify": {
       "first_seen_week": "2026-W44",
       "first_seen_at": "2026-10-26T16:55:11.946307",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 5
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 6
     },
     "wx4766/html-to-video": {
       "first_seen_week": "2026-W44",
@@ -1053,8 +1053,8 @@
     "citrolabs/ego-lite": {
       "first_seen_week": "2026-W45",
       "first_seen_at": "2026-11-02T20:29:02.505118",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 2
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 3
     },
     "baidu/Unlimited-OCR": {
       "first_seen_week": "2026-W45",
@@ -1209,8 +1209,8 @@
     "heydamir/unslop": {
       "first_seen_week": "2026-W46",
       "first_seen_at": "2026-11-09T21:00:03.958494",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 5
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 6
     },
     "storytold/craft-anything": {
       "first_seen_week": "2026-W46",
@@ -1497,8 +1497,8 @@
     "google-labs-code/stitch-skills": {
       "first_seen_week": "2026-W47",
       "first_seen_at": "2026-11-18T17:21:00.257272",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 15
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 16
     },
     "ag-ui-protocol/ag-ui": {
       "first_seen_week": "2026-W47",
@@ -1761,14 +1761,14 @@
     "zhouxiaoka/autoclip": {
       "first_seen_week": "2026-W49",
       "first_seen_at": "2026-11-30T23:37:12.549831",
-      "last_seen_at": "2026-12-08T20:35:10.875314",
-      "seen_count": 6
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 7
     },
     "kunkundi/crossdesk": {
       "first_seen_week": "2026-W49",
       "first_seen_at": "2026-11-30T23:37:12.549831",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 2
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 3
     },
     "Anil-matcha/Open-Generative-AI": {
       "first_seen_week": "2026-W49",
@@ -1863,8 +1863,8 @@
     "thesysdev/openui": {
       "first_seen_week": "2026-W49",
       "first_seen_at": "2026-12-05T17:18:04.081329",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 9
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 10
     },
     "bitcoin/bitcoin": {
       "first_seen_week": "2026-W49",
@@ -1875,14 +1875,14 @@
     "wrong-nebula/forma": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-07T23:59:08.298237",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 1
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 2
     },
     "QuixiAI/nvdriver": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-07T23:59:08.298237",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 1
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 2
     },
     "CloakHQ/CloakBrowser": {
       "first_seen_week": "2026-W50",
@@ -1983,14 +1983,14 @@
     "andrewyng/openworker": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-08T20:35:10.875314",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 7
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 8
     },
     "magnitudedev/magnitude": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-08T20:35:10.875314",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 7
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 8
     },
     "jundot/omlx": {
       "first_seen_week": "2026-W50",
@@ -2025,43 +2025,175 @@
     "BitterSecurity/Decepticon": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 5
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 6
     },
     "langbot-app/LangBot": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 5
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 6
     },
     "koala73/worldmonitor": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-13T00:15:54.192609",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 3
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 4
     },
     "RinDig/icm-architect": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-13T23:54:31.896666",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 2
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 3
     },
     "hindsightai/hindsight": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-13T23:54:31.896666",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 2
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 3
     },
     "forcedotcom/sf-skills": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-15T05:20:45.678599",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
-      "seen_count": 1
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 2
     },
     "xtool-org/xtool": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-15T05:20:45.678599",
-      "last_seen_at": "2026-12-15T05:20:45.678599",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 2
+    },
+    "gamingwithhomie/larp": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "tiann/iDroid": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "HKUDS/Game-Anything": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "mxhm11cr/WSM": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "skuza-oss/vodka": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "Nwflower/Reims-Go": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "openai/mcpfs": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "JenkinWoo/sheeridVerify": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "eslint/eslint": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "gitkb/meta": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "moreSwift/swift-cross-ui": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "weavon/weavon": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "jordond/dfdu": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "ismoshushi/mocast": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "ixiehao/ezNTFS": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "matthart1983/netwatch": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "topcss/SQLiteAnything": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "woodti/noda": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "Harrison-Yuan/Voxril": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "zwyyy456/gitstride": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "Yvsleyen00941/Frostline": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
+      "seen_count": 1
+    },
+    "zhushen12580/tangshi-gpt": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-15T07:54:08.392579",
+      "last_seen_at": "2026-12-15T07:54:08.392579",
       "seen_count": 1
     }
   }
