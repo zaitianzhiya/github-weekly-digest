@@ -1989,8 +1989,8 @@
     "magnitudedev/magnitude": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-08T20:35:10.875314",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
-      "seen_count": 10
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 11
     },
     "jundot/omlx": {
       "first_seen_week": "2026-W50",
@@ -2025,20 +2025,20 @@
     "BitterSecurity/Decepticon": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
-      "seen_count": 8
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 9
     },
     "langbot-app/LangBot": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
-      "seen_count": 8
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 9
     },
     "koala73/worldmonitor": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-13T00:15:54.192609",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
-      "seen_count": 6
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 7
     },
     "RinDig/icm-architect": {
       "first_seen_week": "2026-W50",
@@ -2049,14 +2049,14 @@
     "hindsightai/hindsight": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-13T23:54:31.896666",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
-      "seen_count": 5
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 6
     },
     "forcedotcom/sf-skills": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-15T05:20:45.678599",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
-      "seen_count": 4
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 5
     },
     "xtool-org/xtool": {
       "first_seen_week": "2026-W51",
@@ -2199,25 +2199,31 @@
     "twobirdsfly/Hentai-Park": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
-      "seen_count": 1
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 2
     },
     "MiniMax-AI/minimax-code": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
-      "seen_count": 1
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 2
     },
     "KKKKhazix/khazix-skills": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
-      "seen_count": 1
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 2
     },
     "openai/plugins": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-16T18:59:58.247793",
+      "last_seen_at": "2026-12-17T15:11:54.606768",
+      "seen_count": 2
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "first_seen_week": "2026-W51",
+      "first_seen_at": "2026-12-17T15:11:54.606768",
+      "last_seen_at": "2026-12-17T15:11:54.606768",
       "seen_count": 1
     }
   }
