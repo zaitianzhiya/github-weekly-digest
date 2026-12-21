@@ -171,26 +171,26 @@
     "OpenGithubs/weekly": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T18:14:39.901436",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 12
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 13
     },
     "OpenGithubs/monthly": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T18:14:39.901436",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 12
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 13
     },
     "OpenGithubs/github-weekly-rank": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T18:14:39.901436",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 12
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 13
     },
     "ruanyf/weekly": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-09-28T18:14:39.901436",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 12
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 13
     },
     "posit-dev/great-tables": {
       "first_seen_week": "2026-W40",
@@ -357,8 +357,8 @@
     "cursor/plugins": {
       "first_seen_week": "2026-W41",
       "first_seen_at": "2026-10-05T17:13:38.708025",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 29
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 30
     },
     "caddyserver/caddy": {
       "first_seen_week": "2026-W41",
@@ -471,8 +471,8 @@
     "openai/math": {
       "first_seen_week": "2026-W42",
       "first_seen_at": "2026-10-12T19:58:19.088122",
-      "last_seen_at": "2026-10-12T19:58:19.088122",
-      "seen_count": 1
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 2
     },
     "rehan-remade/universal-modder": {
       "first_seen_week": "2026-W42",
@@ -1209,8 +1209,8 @@
     "heydamir/unslop": {
       "first_seen_week": "2026-W46",
       "first_seen_at": "2026-11-09T21:00:03.958494",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 6
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 7
     },
     "storytold/craft-anything": {
       "first_seen_week": "2026-W46",
@@ -1731,8 +1731,8 @@
     "alesha-pro/llm.asm": {
       "first_seen_week": "2026-W48",
       "first_seen_at": "2026-11-27T18:16:42.741856",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 2
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 3
     },
     "omonkeyz/xbox-emulator": {
       "first_seen_week": "2026-W48",
@@ -1755,8 +1755,8 @@
     "erkamyaman/rust-anything": {
       "first_seen_week": "2026-W49",
       "first_seen_at": "2026-11-30T23:37:12.549831",
-      "last_seen_at": "2026-12-07T23:59:08.298237",
-      "seen_count": 2
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 3
     },
     "zhouxiaoka/autoclip": {
       "first_seen_week": "2026-W49",
@@ -1875,14 +1875,14 @@
     "wrong-nebula/forma": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-07T23:59:08.298237",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 2
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 3
     },
     "QuixiAI/nvdriver": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-07T23:59:08.298237",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 2
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 3
     },
     "CloakHQ/CloakBrowser": {
       "first_seen_week": "2026-W50",
@@ -1947,8 +1947,8 @@
     "Ray-lea/Argus": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-07T23:59:08.298237",
-      "last_seen_at": "2026-12-21T17:59:05.939184",
-      "seen_count": 5
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 6
     },
     "LingyiChen-AI/huiyi": {
       "first_seen_week": "2026-W50",
@@ -1989,8 +1989,8 @@
     "magnitudedev/magnitude": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-08T20:35:10.875314",
-      "last_seen_at": "2026-12-21T17:59:05.939184",
-      "seen_count": 15
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 16
     },
     "jundot/omlx": {
       "first_seen_week": "2026-W50",
@@ -2025,14 +2025,14 @@
     "BitterSecurity/Decepticon": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-21T17:59:05.939184",
-      "seen_count": 13
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 14
     },
     "langbot-app/LangBot": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-20T14:40:31.029397",
-      "seen_count": 12
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 13
     },
     "koala73/worldmonitor": {
       "first_seen_week": "2026-W50",
@@ -2073,14 +2073,14 @@
     "tiann/iDroid": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-15T07:54:08.392579",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 1
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 2
     },
     "HKUDS/Game-Anything": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-15T07:54:08.392579",
-      "last_seen_at": "2026-12-15T07:54:08.392579",
-      "seen_count": 1
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 2
     },
     "mxhm11cr/WSM": {
       "first_seen_week": "2026-W51",
@@ -2199,8 +2199,8 @@
     "twobirdsfly/Hentai-Park": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-21T17:59:05.939184",
-      "seen_count": 6
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 7
     },
     "MiniMax-AI/minimax-code": {
       "first_seen_week": "2026-W51",
@@ -2217,25 +2217,145 @@
     "openai/plugins": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-21T17:59:05.939184",
-      "seen_count": 6
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 7
     },
     "shanraisshan/claude-code-best-practice": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-17T15:11:54.606768",
-      "last_seen_at": "2026-12-21T17:59:05.939184",
-      "seen_count": 5
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 6
     },
     "google-gemini/gemini-skills": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-19T14:21:36.740435",
-      "last_seen_at": "2026-12-21T17:59:05.939184",
-      "seen_count": 3
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 4
     },
     "deepseek-ai/3FS": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-21T17:59:05.939184",
-      "last_seen_at": "2026-12-21T17:59:05.939184",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 2
+    },
+    "walidboulanouar/freefall": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "anthropics/rattle": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "gary23w/f-ck_data_brokers": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "saadkamal/opensky": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "ACE-Music/ACE-Music-V1-Flash": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "jonathanmuller/NoModem": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "51bodila/all-uncensored-ai": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "azakhary/humanoit": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "lymvista/DeskDive": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "rokartur/rscode": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "Lyra-Language/termina": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "mengdehong/GiliGili": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "Dreamt-Deer-Waking-Fish/galasphere-2027": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "chiehmin/miband-pulse": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "Hugohong258/difftape": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "gfddmw/Lightweight-SRT": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "openboard-chat/openboard": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "holynova/photo-breakout": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "coneshare/coneshare": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
+      "seen_count": 1
+    },
+    "xiaoguo123456/qc-meteo": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T19:54:57.326614",
+      "last_seen_at": "2026-12-21T19:54:57.326614",
       "seen_count": 1
     }
   }

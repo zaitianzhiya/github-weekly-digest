@@ -17,4 +17,4 @@ SORT confidence_score DESC
 
 ## Projects
 
-- [[forcedotcom--sf-skills|forcedotcom/sf-skills]] — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+- [[deepseek-ai--3FS|deepseek-ai/3FS]] — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.

@@ -17,4 +17,4 @@ SORT confidence_score DESC
 
 ## Projects
 
-- [[xtool-org--xtool|xtool-org/xtool]] — Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
+- [[deepseek-ai--3FS|deepseek-ai/3FS]] — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.

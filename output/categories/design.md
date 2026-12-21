@@ -17,4 +17,4 @@ SORT confidence_score DESC
 
 ## Projects
 
-- [[debpalash--VoiceStudio|debpalash/VoiceStudio]] — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.
+- [[deepseek-ai--3FS|deepseek-ai/3FS]] — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
