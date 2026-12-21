@@ -1947,8 +1947,8 @@
     "Ray-lea/Argus": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-07T23:59:08.298237",
-      "last_seen_at": "2026-12-20T14:40:31.029397",
-      "seen_count": 4
+      "last_seen_at": "2026-12-21T17:59:05.939184",
+      "seen_count": 5
     },
     "LingyiChen-AI/huiyi": {
       "first_seen_week": "2026-W50",
@@ -1989,8 +1989,8 @@
     "magnitudedev/magnitude": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-08T20:35:10.875314",
-      "last_seen_at": "2026-12-20T14:40:31.029397",
-      "seen_count": 14
+      "last_seen_at": "2026-12-21T17:59:05.939184",
+      "seen_count": 15
     },
     "jundot/omlx": {
       "first_seen_week": "2026-W50",
@@ -2025,8 +2025,8 @@
     "BitterSecurity/Decepticon": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-20T14:40:31.029397",
-      "seen_count": 12
+      "last_seen_at": "2026-12-21T17:59:05.939184",
+      "seen_count": 13
     },
     "langbot-app/LangBot": {
       "first_seen_week": "2026-W50",
@@ -2199,8 +2199,8 @@
     "twobirdsfly/Hentai-Park": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-20T14:40:31.029397",
-      "seen_count": 5
+      "last_seen_at": "2026-12-21T17:59:05.939184",
+      "seen_count": 6
     },
     "MiniMax-AI/minimax-code": {
       "first_seen_week": "2026-W51",
@@ -2217,20 +2217,26 @@
     "openai/plugins": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-20T14:40:31.029397",
-      "seen_count": 5
+      "last_seen_at": "2026-12-21T17:59:05.939184",
+      "seen_count": 6
     },
     "shanraisshan/claude-code-best-practice": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-17T15:11:54.606768",
-      "last_seen_at": "2026-12-20T14:40:31.029397",
-      "seen_count": 4
+      "last_seen_at": "2026-12-21T17:59:05.939184",
+      "seen_count": 5
     },
     "google-gemini/gemini-skills": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-19T14:21:36.740435",
-      "last_seen_at": "2026-12-20T14:40:31.029397",
-      "seen_count": 2
+      "last_seen_at": "2026-12-21T17:59:05.939184",
+      "seen_count": 3
+    },
+    "deepseek-ai/3FS": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-21T17:59:05.939184",
+      "last_seen_at": "2026-12-21T17:59:05.939184",
+      "seen_count": 1
     }
   }
 }
