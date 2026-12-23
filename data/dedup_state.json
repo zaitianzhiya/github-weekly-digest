@@ -1947,8 +1947,8 @@
     "Ray-lea/Argus": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-07T23:59:08.298237",
-      "last_seen_at": "2026-12-22T15:57:45.296926",
-      "seen_count": 7
+      "last_seen_at": "2026-12-23T15:52:24.890490",
+      "seen_count": 8
     },
     "LingyiChen-AI/huiyi": {
       "first_seen_week": "2026-W50",
@@ -2025,8 +2025,8 @@
     "BitterSecurity/Decepticon": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-22T15:57:45.296926",
-      "seen_count": 15
+      "last_seen_at": "2026-12-23T15:52:24.890490",
+      "seen_count": 16
     },
     "langbot-app/LangBot": {
       "first_seen_week": "2026-W50",
@@ -2199,8 +2199,8 @@
     "twobirdsfly/Hentai-Park": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-22T15:57:45.296926",
-      "seen_count": 8
+      "last_seen_at": "2026-12-23T15:52:24.890490",
+      "seen_count": 9
     },
     "MiniMax-AI/minimax-code": {
       "first_seen_week": "2026-W51",
@@ -2217,26 +2217,26 @@
     "openai/plugins": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-16T18:59:58.247793",
-      "last_seen_at": "2026-12-22T15:57:45.296926",
-      "seen_count": 8
+      "last_seen_at": "2026-12-23T15:52:24.890490",
+      "seen_count": 9
     },
     "shanraisshan/claude-code-best-practice": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-17T15:11:54.606768",
-      "last_seen_at": "2026-12-22T15:57:45.296926",
-      "seen_count": 7
+      "last_seen_at": "2026-12-23T15:52:24.890490",
+      "seen_count": 8
     },
     "google-gemini/gemini-skills": {
       "first_seen_week": "2026-W51",
       "first_seen_at": "2026-12-19T14:21:36.740435",
-      "last_seen_at": "2026-12-22T15:57:45.296926",
-      "seen_count": 5
+      "last_seen_at": "2026-12-23T15:52:24.890490",
+      "seen_count": 6
     },
     "deepseek-ai/3FS": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-21T17:59:05.939184",
-      "last_seen_at": "2026-12-22T15:57:45.296926",
-      "seen_count": 3
+      "last_seen_at": "2026-12-23T15:52:24.890490",
+      "seen_count": 4
     },
     "walidboulanouar/freefall": {
       "first_seen_week": "2026-W52",
@@ -2361,14 +2361,14 @@
     "HKUDS/Vibe-Trading": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-22T15:57:45.296926",
-      "last_seen_at": "2026-12-22T15:57:45.296926",
-      "seen_count": 1
+      "last_seen_at": "2026-12-23T15:52:24.890490",
+      "seen_count": 2
     },
     "commaai/openpilot": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-22T15:57:45.296926",
-      "last_seen_at": "2026-12-22T15:57:45.296926",
-      "seen_count": 1
+      "last_seen_at": "2026-12-23T15:52:24.890490",
+      "seen_count": 2
     }
   }
 }
