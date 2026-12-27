@@ -1947,8 +1947,8 @@
     "Ray-lea/Argus": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-07T23:59:08.298237",
-      "last_seen_at": "2026-12-26T14:59:02.730617",
-      "seen_count": 11
+      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "seen_count": 12
     },
     "LingyiChen-AI/huiyi": {
       "first_seen_week": "2026-W50",
@@ -2235,8 +2235,8 @@
     "deepseek-ai/3FS": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-21T17:59:05.939184",
-      "last_seen_at": "2026-12-26T14:59:02.730617",
-      "seen_count": 7
+      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "seen_count": 8
     },
     "walidboulanouar/freefall": {
       "first_seen_week": "2026-W52",
@@ -2361,8 +2361,8 @@
     "HKUDS/Vibe-Trading": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-22T15:57:45.296926",
-      "last_seen_at": "2026-12-26T14:59:02.730617",
-      "seen_count": 5
+      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "seen_count": 6
     },
     "commaai/openpilot": {
       "first_seen_week": "2026-W52",
@@ -2373,37 +2373,43 @@
     "kalil0321/reverse-api-engineer": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-24T15:46:29.237954",
-      "last_seen_at": "2026-12-26T14:59:02.730617",
-      "seen_count": 3
+      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "seen_count": 4
     },
     "NVIDIA/garak": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-24T15:46:29.237954",
-      "last_seen_at": "2026-12-26T14:59:02.730617",
-      "seen_count": 3
+      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "seen_count": 4
     },
     "immich-app/immich": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-24T15:46:29.237954",
-      "last_seen_at": "2026-12-26T14:59:02.730617",
-      "seen_count": 3
+      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "seen_count": 4
     },
     "google/GNM": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-26T14:59:02.730617",
-      "seen_count": 1
+      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "seen_count": 2
     },
     "mlflow/mlflow": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-26T14:59:02.730617",
-      "seen_count": 1
+      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "seen_count": 2
     },
     "Thysrael/Horizon": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-26T14:59:02.730617",
+      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "seen_count": 2
+    },
+    "openhackai/OpenHack": {
+      "first_seen_week": "2026-W52",
+      "first_seen_at": "2026-12-27T15:27:45.959471",
+      "last_seen_at": "2026-12-27T15:27:45.959471",
       "seen_count": 1
     }
   }
