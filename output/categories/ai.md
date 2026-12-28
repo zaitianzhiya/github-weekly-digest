@@ -1,12 +1,12 @@
 ---
 type: category-moc
 category: AI
-total_projects: 1
+total_projects: 2
 ---
 
 # AI
 
-> 1 projects
+> 2 projects
 
 ```dataview
 TABLE language, stars, confidence_grade
@@ -17,4 +17,5 @@ SORT confidence_score DESC
 
 ## Projects
 
-- [[deepseek-ai--3FS|deepseek-ai/3FS]] — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+- [[0x0funky--agent-sprite-forge|0x0funky/agent-sprite-forge]] — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [[nextlevelbuilder--ui-ux-pro-max-skill|nextlevelbuilder/ui-ux-pro-max-skill]] — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.

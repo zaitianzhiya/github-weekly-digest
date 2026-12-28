@@ -17,5 +17,5 @@ SORT confidence_score DESC
 
 ## Projects
 
-- [[openai--codex-security|openai/codex-security]] — OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security
-- [[QwenLM--qwen-code|QwenLM/qwen-code]] — An open-source AI coding agent that lives in your terminal.
+- [[Gamer92000--echo-dot-assist|Gamer92000/echo-dot-assist]] — Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
+- [[nextlevelbuilder--ui-ux-pro-max-skill|nextlevelbuilder/ui-ux-pro-max-skill]] — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.

@@ -17,4 +17,4 @@ SORT confidence_score DESC
 
 ## Projects
 
-- [[Gaurav-Gosain--tuios|Gaurav-Gosain/tuios]] — A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent.
+- [[nextlevelbuilder--ui-ux-pro-max-skill|nextlevelbuilder/ui-ux-pro-max-skill]] — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.

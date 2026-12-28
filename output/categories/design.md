@@ -17,4 +17,4 @@ SORT confidence_score DESC
 
 ## Projects
 
-- [[deepseek-ai--3FS|deepseek-ai/3FS]] — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+- [[nextlevelbuilder--ui-ux-pro-max-skill|nextlevelbuilder/ui-ux-pro-max-skill]] — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
