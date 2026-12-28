@@ -1947,8 +1947,8 @@
     "Ray-lea/Argus": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-07T23:59:08.298237",
-      "last_seen_at": "2026-12-27T15:27:45.959471",
-      "seen_count": 12
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 13
     },
     "LingyiChen-AI/huiyi": {
       "first_seen_week": "2026-W50",
@@ -2235,8 +2235,8 @@
     "deepseek-ai/3FS": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-21T17:59:05.939184",
-      "last_seen_at": "2026-12-27T15:27:45.959471",
-      "seen_count": 8
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 9
     },
     "walidboulanouar/freefall": {
       "first_seen_week": "2026-W52",
@@ -2361,8 +2361,8 @@
     "HKUDS/Vibe-Trading": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-22T15:57:45.296926",
-      "last_seen_at": "2026-12-27T15:27:45.959471",
-      "seen_count": 6
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 7
     },
     "commaai/openpilot": {
       "first_seen_week": "2026-W52",
@@ -2373,14 +2373,14 @@
     "kalil0321/reverse-api-engineer": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-24T15:46:29.237954",
-      "last_seen_at": "2026-12-27T15:27:45.959471",
-      "seen_count": 4
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 5
     },
     "NVIDIA/garak": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-24T15:46:29.237954",
-      "last_seen_at": "2026-12-27T15:27:45.959471",
-      "seen_count": 4
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 5
     },
     "immich-app/immich": {
       "first_seen_week": "2026-W52",
@@ -2391,25 +2391,43 @@
     "google/GNM": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-27T15:27:45.959471",
-      "seen_count": 2
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 3
     },
     "mlflow/mlflow": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-27T15:27:45.959471",
-      "seen_count": 2
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 3
     },
     "Thysrael/Horizon": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-27T15:27:45.959471",
-      "seen_count": 2
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 3
     },
     "openhackai/OpenHack": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-27T15:27:45.959471",
-      "last_seen_at": "2026-12-27T15:27:45.959471",
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 2
+    },
+    "Gamer92000/echo-dot-assist": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2026-12-28T19:14:34.939187",
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 1
+    },
+    "0x0funky/agent-sprite-forge": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2026-12-28T19:14:34.939187",
+      "last_seen_at": "2026-12-28T19:14:34.939187",
+      "seen_count": 1
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2026-12-28T19:14:34.939187",
+      "last_seen_at": "2026-12-28T19:14:34.939187",
       "seen_count": 1
     }
   }
