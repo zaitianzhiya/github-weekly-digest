@@ -315,8 +315,8 @@
     "Panniantong/Agent-Reach": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-10-03T13:30:39.610556",
-      "last_seen_at": "2026-10-09T15:22:03.215364",
-      "seen_count": 8
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 9
     },
     "NVIDIA/OpenShell": {
       "first_seen_week": "2026-W40",
@@ -2025,8 +2025,8 @@
     "BitterSecurity/Decepticon": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-23T15:52:24.890490",
-      "seen_count": 16
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 17
     },
     "langbot-app/LangBot": {
       "first_seen_week": "2026-W50",
@@ -2361,8 +2361,8 @@
     "HKUDS/Vibe-Trading": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-22T15:57:45.296926",
-      "last_seen_at": "2026-12-28T21:03:58.819321",
-      "seen_count": 8
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 9
     },
     "commaai/openpilot": {
       "first_seen_week": "2026-W52",
@@ -2373,8 +2373,8 @@
     "kalil0321/reverse-api-engineer": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-24T15:46:29.237954",
-      "last_seen_at": "2026-12-28T21:03:58.819321",
-      "seen_count": 6
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 7
     },
     "NVIDIA/garak": {
       "first_seen_week": "2026-W52",
@@ -2391,20 +2391,20 @@
     "google/GNM": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-28T21:03:58.819321",
-      "seen_count": 4
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 5
     },
     "mlflow/mlflow": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-28T21:03:58.819321",
-      "seen_count": 4
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 5
     },
     "Thysrael/Horizon": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-28T21:03:58.819321",
-      "seen_count": 4
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 5
     },
     "openhackai/OpenHack": {
       "first_seen_week": "2026-W52",
@@ -2415,20 +2415,20 @@
     "Gamer92000/echo-dot-assist": {
       "first_seen_week": "2026-W53",
       "first_seen_at": "2026-12-28T19:14:34.939187",
-      "last_seen_at": "2026-12-28T21:03:58.819321",
-      "seen_count": 2
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 3
     },
     "0x0funky/agent-sprite-forge": {
       "first_seen_week": "2026-W53",
       "first_seen_at": "2026-12-28T19:14:34.939187",
-      "last_seen_at": "2026-12-28T21:03:58.819321",
-      "seen_count": 2
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 3
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "first_seen_week": "2026-W53",
       "first_seen_at": "2026-12-28T19:14:34.939187",
-      "last_seen_at": "2026-12-28T21:03:58.819321",
-      "seen_count": 2
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 3
     },
     "the-shop/mitnc": {
       "first_seen_week": "2026-W53",
@@ -2518,6 +2518,30 @@
       "first_seen_week": "2026-W53",
       "first_seen_at": "2026-12-28T21:03:58.819321",
       "last_seen_at": "2026-12-28T21:03:58.819321",
+      "seen_count": 1
+    },
+    "NVIDIA/NOCA": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2026-12-29T16:37:46.617287",
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 1
+    },
+    "anthropics/sandbox-runtime": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2026-12-29T16:37:46.617287",
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 1
+    },
+    "google/or-tools": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2026-12-29T16:37:46.617287",
+      "last_seen_at": "2026-12-29T16:37:46.617287",
+      "seen_count": 1
+    },
+    "sergebulaev/linkedin-skills": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2026-12-29T16:37:46.617287",
+      "last_seen_at": "2026-12-29T16:37:46.617287",
       "seen_count": 1
     }
   }
