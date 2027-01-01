@@ -315,8 +315,8 @@
     "Panniantong/Agent-Reach": {
       "first_seen_week": "2026-W40",
       "first_seen_at": "2026-10-03T13:30:39.610556",
-      "last_seen_at": "2026-12-31T16:31:24.562875",
-      "seen_count": 11
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 12
     },
     "NVIDIA/OpenShell": {
       "first_seen_week": "2026-W40",
@@ -1233,8 +1233,8 @@
     "anhao/ai-pose-gallery-zh": {
       "first_seen_week": "2026-W46",
       "first_seen_at": "2026-11-09T21:00:03.958494",
-      "last_seen_at": "2026-12-31T16:31:24.562875",
-      "seen_count": 6
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 7
     },
     "jakubkrehel/skills": {
       "first_seen_week": "2026-W46",
@@ -2025,8 +2025,8 @@
     "BitterSecurity/Decepticon": {
       "first_seen_week": "2026-W50",
       "first_seen_at": "2026-12-11T01:40:16.120493",
-      "last_seen_at": "2026-12-31T16:31:24.562875",
-      "seen_count": 19
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 20
     },
     "langbot-app/LangBot": {
       "first_seen_week": "2026-W50",
@@ -2373,8 +2373,8 @@
     "kalil0321/reverse-api-engineer": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-24T15:46:29.237954",
-      "last_seen_at": "2026-12-31T16:31:24.562875",
-      "seen_count": 9
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 10
     },
     "NVIDIA/garak": {
       "first_seen_week": "2026-W52",
@@ -2403,8 +2403,8 @@
     "Thysrael/Horizon": {
       "first_seen_week": "2026-W52",
       "first_seen_at": "2026-12-26T14:59:02.730617",
-      "last_seen_at": "2026-12-31T16:31:24.562875",
-      "seen_count": 7
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 8
     },
     "openhackai/OpenHack": {
       "first_seen_week": "2026-W52",
@@ -2415,20 +2415,20 @@
     "Gamer92000/echo-dot-assist": {
       "first_seen_week": "2026-W53",
       "first_seen_at": "2026-12-28T19:14:34.939187",
-      "last_seen_at": "2026-12-31T16:31:24.562875",
-      "seen_count": 5
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 6
     },
     "0x0funky/agent-sprite-forge": {
       "first_seen_week": "2026-W53",
       "first_seen_at": "2026-12-28T19:14:34.939187",
-      "last_seen_at": "2026-12-31T16:31:24.562875",
-      "seen_count": 5
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 6
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "first_seen_week": "2026-W53",
       "first_seen_at": "2026-12-28T19:14:34.939187",
-      "last_seen_at": "2026-12-31T16:31:24.562875",
-      "seen_count": 5
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 6
     },
     "the-shop/mitnc": {
       "first_seen_week": "2026-W53",
@@ -2541,8 +2541,26 @@
     "sergebulaev/linkedin-skills": {
       "first_seen_week": "2026-W53",
       "first_seen_at": "2026-12-29T16:37:46.617287",
-      "last_seen_at": "2026-12-31T16:31:24.562875",
-      "seen_count": 3
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 4
+    },
+    "OpenBMB/VoxCPM": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2027-01-01T16:48:40.221618",
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 1
+    },
+    "NVIDIA/warp": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2027-01-01T16:48:40.221618",
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 1
+    },
+    "bytedance/deer-flow": {
+      "first_seen_week": "2026-W53",
+      "first_seen_at": "2027-01-01T16:48:40.221618",
+      "last_seen_at": "2027-01-01T16:48:40.221618",
+      "seen_count": 1
     }
   }
 }
